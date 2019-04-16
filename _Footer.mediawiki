@@ -1,0 +1,4 @@
+> 1. * # RhinoLINUX Software Ltd - All original code is Copyright 2019 The RhinoLINUX > Project
+
+The use of RhinoLINUX OS and other software is ENTIRELY AT YOUR OWN RISK
+
